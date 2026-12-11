@@ -9,66 +9,76 @@ public_folder: "/llewnam-portfolio/assets/images/works"
 collections:
   - name: "creative-archive"
     label: "Creative Archive"
-    folder: "_projects"
-    create: true
-    delete: true
-    slug: "{{slug}}"
-    extension: "json"
-    format: "json"
 
-    fields:
-      - label: "Work Title"
-        name: "title"
-        widget: "string"
+    files:
+      - name: "works"
+        label: "All Works"
+        file: "content/works.json"
 
-      - label: "Category"
-        name: "category"
-        widget: "select"
-        options:
-          - { label: "School Papers", value: "school-papers" }
-          - { label: "Posters", value: "posters" }
-          - { label: "Logos", value: "logos" }
-          - { label: "Videos", value: "videos" }
-          - { label: "Other Works", value: "other-works" }
-          - { label: "Me on the Field", value: "me-on-the-field" }
+        fields:
+          - label: "Archive Entries"
+            name: "works"
+            widget: "list"
+            required: false
+            allow_add: true
+            allow_delete: true
+            allow_reorder: true
+            collapsed: true
+            summary: "{{fields.title}}"
 
-      - label: "Description"
-        name: "description"
-        widget: "text"
-        required: false
+            fields:
+              - label: "Work Title"
+                name: "title"
+                widget: "string"
 
-      - label: "Cover Image"
-        name: "image"
-        widget: "image"
-        required: false
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options:
+                  - { label: "School Papers", value: "school-papers" }
+                  - { label: "Posters", value: "posters" }
+                  - { label: "Logos", value: "logos" }
+                  - { label: "Videos", value: "videos" }
+                  - { label: "Other Works", value: "other-works" }
+                  - { label: "Me on the Field", value: "me-on-the-field" }
 
-      - label: "Additional Images"
-        name: "gallery"
-        widget: "list"
-        required: false
-        field:
-          label: "Image"
-          name: "image"
-          widget: "image"
+              - label: "Description"
+                name: "description"
+                widget: "text"
+                required: false
 
-      - label: "Video URL"
-        name: "video_url"
-        widget: "string"
-        required: false
-        hint: "Paste a video link from YouTube or another video platform."
+              - label: "Cover Image"
+                name: "image"
+                widget: "image"
+                required: false
 
-      - label: "Project Link"
-        name: "link"
-        widget: "string"
-        required: false
+              - label: "Additional Images"
+                name: "gallery"
+                widget: "list"
+                required: false
+                field:
+                  label: "Image"
+                  name: "image"
+                  widget: "image"
 
-      - label: "Date"
-        name: "date"
-        widget: "datetime"
-        required: false
+              - label: "Video URL"
+                name: "video_url"
+                widget: "string"
+                required: false
+                hint: "Paste a video link from YouTube or another video platform."
 
-      - label: "Featured Work"
-        name: "featured"
-        widget: "boolean"
-        default: false
-        required: false
+              - label: "Project Link"
+                name: "link"
+                widget: "string"
+                required: false
+
+              - label: "Date"
+                name: "date"
+                widget: "datetime"
+                required: false
+
+              - label: "Featured Work"
+                name: "featured"
+                widget: "boolean"
+                default: false
+                required: false
