@@ -3,20 +3,82 @@ backend:
   name: turbo-github
   turbo_site_id: f41c344c-54f6-409b-89d7-81bd63cafab3
 
+# Where uploaded images are stored in your GitHub repository
 media_folder: "assets/images"
-public_folder: "/assets/images"
+public_folder: "/llewnam-portfolio/assets/images"
 
 collections:
   - name: "projects"
-    label: "Projects"
+    label: "Creative Archive"
     folder: "_projects"
     create: true
+    delete: true
     slug: "{{slug}}"
     extension: "json"
     format: "json"
+    summary: "{{title}} — {{category}}"
+
     fields:
-      - { label: "Project Title", name: "title", widget: "string" }
-      - { label: "Description", name: "description", widget: "text" }
-      - { label: "Project Image", name: "image", widget: "image" }
-      - { label: "Project Link", name: "link", widget: "string", required: false }
-      - { label: "Category", name: "category", widget: "string", required: false }
+      - label: "Work Title"
+        name: "title"
+        widget: "string"
+
+      - label: "Category"
+        name: "category"
+        widget: "select"
+        required: false
+        options:
+          - label: "School Papers"
+            value: "School Papers"
+          - label: "Posters"
+            value: "Posters"
+          - label: "Logos"
+            value: "Logos"
+          - label: "Videos"
+            value: "Videos"
+          - label: "Other Works"
+            value: "Other Works"
+          - label: "Me on the Field"
+            value: "Me on the Field"
+
+      - label: "Description"
+        name: "description"
+        widget: "text"
+        required: false
+
+      - label: "Cover Image"
+        name: "image"
+        widget: "image"
+        required: false
+
+      - label: "Additional Images"
+        name: "gallery"
+        widget: "list"
+        required: false
+        field:
+          label: "Image"
+          name: "image"
+          widget: "image"
+
+      - label: "Video URL"
+        name: "video_url"
+        widget: "string"
+        required: false
+        hint: "Paste a YouTube or other hosted video link."
+
+      - label: "Project Link"
+        name: "link"
+        widget: "string"
+        required: false
+
+      - label: "Date"
+        name: "date"
+        widget: "datetime"
+        required: false
+        time_format: false
+
+      - label: "Featured Work"
+        name: "featured"
+        widget: "boolean"
+        default: false
+        required: false
