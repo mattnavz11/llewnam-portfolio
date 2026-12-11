@@ -11,21 +11,16 @@ collections:
     label: "Creative Archive"
 
     files:
-      - name: "works"
+      - name: "all-works"
         label: "All Works"
         file: "content/works.json"
 
         fields:
-          - label: "Archive Entries"
+          - label: "Works"
             name: "works"
             widget: "list"
-            required: false
-            allow_add: true
-            allow_delete: true
-            allow_reorder: true
-            collapsed: true
             summary: "{{fields.title}}"
-
+            collapsed: true
             fields:
               - label: "Work Title"
                 name: "title"
@@ -65,7 +60,7 @@ collections:
                 name: "video_url"
                 widget: "string"
                 required: false
-                hint: "Paste a video link from YouTube or another video platform."
+                hint: "Paste a YouTube or other video link."
 
               - label: "Project Link"
                 name: "link"
