@@ -1,0 +1,22 @@
+
+backend:
+  name: turbo-github
+  turbo_site_id: f41c344c-54f6-409b-89d7-81bd63cafab3
+
+media_folder: "assets/images"
+public_folder: "/assets/images"
+
+collections:
+  - name: "projects"
+    label: "Projects"
+    folder: "_projects"
+    create: true
+    slug: "{{slug}}"
+    extension: "json"
+    format: "json"
+    fields:
+      - { label: "Project Title", name: "title", widget: "string" }
+      - { label: "Description", name: "description", widget: "text" }
+      - { label: "Project Image", name: "image", widget: "image" }
+      - { label: "Project Link", name: "link", widget: "string", required: false }
+      - { label: "Category", name: "category", widget: "string", required: false }
