@@ -1,0 +1,1005 @@
+/* =========================================
+   LLEWNAM ARCHIVE
+   Responsive Stylesheet
+========================================= */
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .archive {
+        width: calc(100% - 55px);
+    }
+
+    .folder-nav {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .folder-link {
+        min-height: 72px;
+        padding: 11px 12px 9px;
+    }
+
+    .folder-link > span:last-child {
+        font-size: 18px;
+    }
+
+    .experience-layout {
+        grid-template-columns: 1.3fr 0.7fr;
+        gap: 25px;
+    }
+
+    .achievement-card {
+        padding: 22px;
+    }
+
+    .achievement-number {
+        font-size: 85px;
+    }
+
+    .contact-layout {
+        gap: 30px;
+    }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+
+    /* COVER */
+
+    .landing {
+        padding: 100px 20px 60px;
+    }
+
+    .landing-note {
+        left: 25px;
+        top: 30px;
+    }
+
+    .landing-footer {
+        right: 25px;
+        bottom: 25px;
+    }
+
+    .folder-scene {
+        width: 94vw;
+    }
+
+    .folder-cover {
+        min-height: auto;
+        padding: 35px 25px 25px;
+    }
+
+    .cover-content {
+        grid-template-columns: 1fr 0.75fr;
+        gap: 18px;
+        padding: 45px 0 30px;
+    }
+
+    .cover-copy h1 {
+        font-size: clamp(42px, 9vw, 60px);
+    }
+
+    .cover-description {
+        font-size: 10px;
+    }
+
+    .cover-portrait {
+        max-width: 190px;
+    }
+
+    .portrait-frame {
+        padding: 6px 6px 23px;
+    }
+
+    .cover-details {
+        gap: 8px;
+    }
+
+    /* ARCHIVE */
+
+    .archive {
+        width: calc(100% - 45px);
+        padding-top: 55px;
+    }
+
+    .archive-header {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .archive-logo {
+        font-size: 39px;
+    }
+
+    .archive-header-note {
+        margin-left: auto;
+        text-align: right;
+    }
+
+    .archive-index {
+        width: 100%;
+    }
+
+    /* NAVIGATION */
+
+    .folder-nav {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+
+        margin-bottom: 65px;
+        top: 8px;
+    }
+
+    .folder-link {
+        min-height: 68px;
+        padding: 10px 11px 9px;
+    }
+
+    .folder-link > span:last-child {
+        font-size: 17px;
+    }
+
+    /* SECTION HEADINGS */
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .file-label {
+        text-align: left;
+    }
+
+    /* ABOUT */
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .about-image-column {
+        width: min(300px, 75%);
+    }
+
+    .about-copy {
+        max-width: 600px;
+    }
+
+    .about-side-note {
+        right: -35px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .project-card:nth-child(2) {
+        transform: translateY(15px);
+    }
+
+    .project-card:nth-child(3) {
+        transform: translateY(0);
+    }
+
+    .project-card:nth-child(4) {
+        transform: translateY(15px);
+    }
+
+    /* EXPERIENCE */
+
+    .experience-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .achievement-card {
+        width: min(400px, 90%);
+        min-height: 270px;
+        margin: 0 auto;
+    }
+
+    .journalism-note {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* SKILLS */
+
+    .skills-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .tools-card {
+        width: min(100%, 500px);
+        margin: 0 auto;
+    }
+
+    /* BEYOND */
+
+    .beyond-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .beyond-card {
+        min-height: 290px;
+        padding: 20px;
+    }
+
+    .beyond-card:nth-child(2),
+    .beyond-card:nth-child(3),
+    .beyond-card:nth-child(4) {
+        transform: none;
+    }
+
+    /* CONTACT */
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-copy {
+        max-width: 550px;
+    }
+
+    .contact-letter {
+        width: min(100%, 550px);
+        margin: 0 auto;
+    }
+
+    .social-links {
+        gap: 18px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    /* COVER */
+
+    .landing {
+        padding: 100px 15px 60px;
+    }
+
+    .landing-note {
+        left: 18px;
+        right: 18px;
+        text-align: center;
+
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .landing-footer {
+        left: 15px;
+        right: 15px;
+
+        text-align: center;
+
+        font-size: 7px;
+    }
+
+    .folder-scene {
+        width: 94vw;
+    }
+
+    .folder-cover {
+        padding: 32px 19px 22px;
+    }
+
+    .folder-tab {
+        right: 25px;
+        font-size: 7px;
+    }
+
+    .folder-topline {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .cover-content {
+        grid-template-columns: 1fr 0.72fr;
+        gap: 12px;
+        padding: 40px 0 25px;
+    }
+
+    .cover-copy .eyebrow {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .cover-copy h1 {
+        font-size: clamp(37px, 10vw, 45px);
+    }
+
+    .cover-description {
+        font-size: 9px;
+        line-height: 1.6;
+    }
+
+    .cover-portrait {
+        max-width: 145px;
+    }
+
+    .portrait-frame {
+        padding: 5px 5px 20px;
+    }
+
+    .portrait-caption {
+        font-size: 6px;
+    }
+
+    .cover-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    .cover-details {
+        justify-content: flex-start;
+    }
+
+    .cover-details span {
+        font-size: 6px;
+    }
+
+    .signature-name {
+        font-size: 19px;
+    }
+
+    .cover-tape {
+        right: 15%;
+    }
+
+    .open-button {
+        gap: 12px;
+        padding: 11px 13px;
+        margin-top: 25px;
+
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    /* ARCHIVE */
+
+    .archive {
+        width: calc(100% - 38px);
+        padding-top: 45px;
+    }
+
+    .archive-header {
+        margin-bottom: 25px;
+    }
+
+    .archive-logo {
+        font-size: 35px;
+    }
+
+    .archive-header-note {
+        font-size: 7px;
+    }
+
+    .archive-index {
+        font-size: 7px;
+    }
+
+    /* NAVIGATION */
+
+    .folder-nav {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 10px;
+
+        margin: 25px 0 55px;
+        top: 8px;
+    }
+
+    .folder-link {
+        min-height: 62px;
+        padding: 9px 11px 8px;
+    }
+
+    .folder-link:nth-child(even) {
+        transform: translateY(5px) rotate(0.5deg);
+    }
+
+    .folder-link:nth-child(odd) {
+        transform: rotate(-0.5deg);
+    }
+
+    .folder-link.active,
+    .folder-link.active:nth-child(n) {
+        transform: translateY(-4px) rotate(0deg);
+    }
+
+    .folder-link > span:last-child {
+        font-size: 16px;
+    }
+
+    /* SECTION STRUCTURE */
+
+    .archive-section {
+        padding: 20px 0 75px;
+        scroll-margin-top: 120px;
+    }
+
+    .section-heading {
+        margin-bottom: 25px;
+    }
+
+    .section-kicker {
+        font-size: 7px;
+        letter-spacing: 1.1px;
+    }
+
+    .section-heading h2 {
+        font-size: 39px;
+    }
+
+    .file-label {
+        font-size: 7px;
+    }
+
+    .section-intro {
+        font-size: 10px;
+        margin-bottom: 28px;
+    }
+
+    /* ABOUT */
+
+    .about-layout {
+        gap: 45px;
+    }
+
+    .about-image-column {
+        width: 75%;
+    }
+
+    .about-side-note {
+        right: -28px;
+        bottom: 60px;
+        width: 130px;
+        padding: 10px;
+    }
+
+    .about-side-note p {
+        font-size: 15px;
+    }
+
+    .image-caption {
+        font-size: 6px;
+        letter-spacing: 0.7px;
+    }
+
+    .about-copy h3 {
+        font-size: 36px;
+    }
+
+    .about-copy > p {
+        font-size: 10px;
+    }
+
+    .about-facts {
+        gap: 17px 12px;
+    }
+
+    .fact-item strong {
+        font-size: 16px;
+    }
+
+    .about-quote {
+        width: 100%;
+        margin-top: 55px;
+        padding: 25px 15px;
+    }
+
+    .about-quote p {
+        font-size: 25px;
+    }
+
+    /* PROJECTS */
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .project-card:nth-child(2),
+    .project-card:nth-child(3),
+    .project-card:nth-child(4) {
+        transform: none;
+    }
+
+    .project-image {
+        aspect-ratio: 16 / 10;
+    }
+
+    .project-placeholder strong {
+        font-size: 42px;
+    }
+
+    .project-info h3 {
+        font-size: 28px;
+    }
+
+    .project-info p {
+        font-size: 10px;
+    }
+
+    .projects-note {
+        margin-top: 40px;
+        font-size: 14px;
+    }
+
+    /* EXPERIENCE */
+
+    .experience-layout {
+        gap: 30px;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        padding: 18px 0;
+    }
+
+    .experience-year {
+        font-size: 7px;
+    }
+
+    .experience-details h3 {
+        font-size: 22px;
+    }
+
+    .experience-type {
+        grid-column: 1;
+        margin-top: 2px;
+    }
+
+    .achievement-card {
+        width: 90%;
+        min-height: 260px;
+        padding: 23px;
+    }
+
+    .achievement-number {
+        font-size: 85px;
+    }
+
+    .journalism-roles {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    /* SKILLS */
+
+    .skills-layout {
+        gap: 30px;
+    }
+
+    .skill-topline h3 {
+        font-size: 20px;
+    }
+
+    .skill-topline span {
+        font-size: 6px;
+    }
+
+    .tools-card {
+        padding: 24px;
+    }
+
+    .tools-card h3 {
+        font-size: 27px;
+    }
+
+    .tool-tags span {
+        font-size: 7px;
+    }
+
+    /* BEYOND */
+
+    .beyond-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .beyond-card {
+        min-height: 260px;
+        padding: 22px;
+    }
+
+    .beyond-card h3 {
+        font-size: 30px;
+    }
+
+    .beyond-card p {
+        font-size: 10px;
+    }
+
+    .beyond-footer-note {
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    /* CONTACT */
+
+    .contact-copy h3 {
+        font-size: 40px;
+    }
+
+    .contact-copy > p {
+        font-size: 10px;
+    }
+
+    .contact-email {
+        font-size: 9px;
+    }
+
+    .contact-letter {
+        padding: 25px 20px;
+    }
+
+    .letter-topline {
+        font-size: 6px;
+        letter-spacing: 0.6px;
+        margin-bottom: 25px;
+    }
+
+    .contact-letter > p:not(.letter-greeting):not(.letter-signoff) {
+        font-size: 9px;
+    }
+
+    .letter-stamp {
+        right: 15px;
+        bottom: 15px;
+        font-size: 10px;
+    }
+
+    .social-links {
+        gap: 15px;
+    }
+
+    .social-heading {
+        width: 100%;
+    }
+
+    /* FOOTER */
+
+    .archive-footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+
+        font-size: 7px;
+    }
+
+    .archive-footer p {
+        text-align: left;
+    }
+
+    /* RETURN BUTTON */
+
+    .return-button {
+        right: 15px;
+        bottom: 15px;
+
+        padding: 11px 14px;
+        gap: 8px;
+
+        font-size: 7px;
+        letter-spacing: 0.8px;
+    }
+
+    .return-arrow {
+        font-size: 16px;
+    }
+
+}
+
+/* =========================================
+   VERY SMALL SCREENS
+========================================= */
+
+@media (max-width: 360px) {
+
+    .archive {
+        width: calc(100% - 28px);
+    }
+
+    .cover-copy h1 {
+        font-size: 35px;
+    }
+
+    .cover-portrait {
+        max-width: 125px;
+    }
+
+    .folder-link {
+        min-height: 58px;
+        padding: 8px 9px 7px;
+    }
+
+    .folder-link > span:last-child {
+        font-size: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .about-copy h3 {
+        font-size: 32px;
+    }
+
+    .contact-copy h3 {
+        font-size: 35px;
+    }
+
+}
+
+
+/* =========================================
+   TYPOGRAPHY REFINEMENT — RESPONSIVE
+========================================= */
+
+/* TABLET */
+@media (max-width: 760px) {
+
+    .cover-description {
+        font-size: 12px;
+    }
+
+    .section-intro {
+        font-size: 13px;
+    }
+
+    .about-copy > p {
+        font-size: 13px;
+    }
+
+    .project-info p,
+    .beyond-card p {
+        font-size: 12px;
+    }
+
+    .experience-details p {
+        font-size: 12px;
+    }
+
+    .contact-copy > p {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    .landing-note,
+    .landing-footer {
+        font-size: 9px;
+    }
+
+    .folder-topline {
+        font-size: 9px;
+    }
+
+    .cover-copy .eyebrow {
+        font-size: 9px;
+    }
+
+    .cover-description {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .portrait-caption {
+        font-size: 8px;
+    }
+
+    .cover-details span {
+        font-size: 8px;
+    }
+
+    .open-button {
+        font-size: 10px;
+    }
+
+    .archive-header-note {
+        font-size: 9px;
+    }
+
+    .archive-header-note strong {
+        font-size: 11px;
+    }
+
+    .archive-index {
+        font-size: 9px;
+    }
+
+    .folder-number {
+        font-size: 9px;
+    }
+
+    .folder-link > span:last-child {
+        font-size: 17px;
+    }
+
+    .section-kicker,
+    .file-label {
+        font-size: 9px;
+    }
+
+    .section-intro {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .document-topline {
+        font-size: 9px;
+    }
+
+    .image-caption {
+        font-size: 8px;
+    }
+
+    .about-copy > p {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+    .fact-label {
+        font-size: 9px;
+    }
+
+    .quote-credit {
+        font-size: 9px;
+    }
+
+    .project-meta {
+        font-size: 9px;
+    }
+
+    .project-info p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .project-link {
+        font-size: 10px;
+    }
+
+    .experience-year {
+        font-size: 9px;
+    }
+
+    .experience-details p {
+        font-size: 11px;
+    }
+
+    .experience-type {
+        font-size: 9px;
+    }
+
+    .achievement-card p {
+        font-size: 12px;
+    }
+
+    .achievement-bottom {
+        font-size: 9px;
+    }
+
+    .skill-topline span {
+        font-size: 9px;
+    }
+
+    .tool-tags span {
+        font-size: 9px;
+    }
+
+    .beyond-card-top {
+        font-size: 9px;
+    }
+
+    .beyond-category {
+        font-size: 9px;
+    }
+
+    .beyond-card p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .loop-stats span {
+        font-size: 9px;
+    }
+
+    .beyond-link {
+        font-size: 10px;
+    }
+
+    .interest-list span {
+        font-size: 9px;
+    }
+
+    .beyond-footer-note {
+        font-size: 9px;
+    }
+
+    .contact-copy > p {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .contact-email {
+        font-size: 10px;
+    }
+
+    .letter-topline {
+        font-size: 8px;
+    }
+
+    .contact-letter > p:not(.letter-greeting):not(.letter-signoff) {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .social-heading {
+        font-size: 9px;
+    }
+
+    .social-links a {
+        font-size: 9px;
+    }
+
+    .archive-footer {
+        font-size: 9px;
+    }
+
+    .return-button {
+        font-size: 9px;
+    }
+}
+
+/* VERY SMALL SCREENS */
+@media (max-width: 360px) {
+
+    .cover-description {
+        font-size: 10px;
+    }
+
+    .folder-link > span:last-child {
+        font-size: 16px;
+    }
+
+    .section-intro {
+        font-size: 11px;
+    }
+
+    .about-copy > p,
+    .project-info p,
+    .beyond-card p {
+        font-size: 11px;
+    }
+
+    .contact-copy > p {
+        font-size: 11px;
+    }
+}
